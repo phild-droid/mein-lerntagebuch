@@ -7,4 +7,4 @@ Gestern habe ich ganz viel gelernt übers Ideal Customer Profile, dann nochmal z
 Heute habe ich nochmal ein weiteres Interview geführt. Und daraus schärfe ich jetzt gerade die Idee.
 
 ## Wie habe ich es gelöst?
-Das Gelernte habe ich heute gleich eingebaut in meinen Interviewleitfaden.
+Das Gelernte habe ich gleich eingebaut in meinen Interviewleitfaden.
